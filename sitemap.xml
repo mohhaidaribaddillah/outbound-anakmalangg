@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <url>
+    <loc>https://outbound-anakmalangg.vercel.app/</loc>
+    <lastmod>2026-02-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://outbound-anakmalangg.vercel.app/images/hero.png</image:loc>
+      <image:title>Gemilang Katun Outbound - Outbound Anak Usia Dini di Malang</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://outbound-anakmalangg.vercel.app/blog.html</loc>
+    <lastmod>2026-02-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://outbound-anakmalangg.vercel.app/blog/manfaat-outbound-anak-usia-dini-di-malang.html</loc>
+    <lastmod>2026-02-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://outbound-anakmalangg.vercel.app/images/blog1.png</image:loc>
+      <image:title>Manfaat Outbound Anak Usia Dini di Malang untuk Tumbuh Kembang</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://outbound-anakmalangg.vercel.app/blog/rekomendasi-tempat-outbound-anak-di-malang.html</loc>
+    <lastmod>2026-02-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://outbound-anakmalangg.vercel.app/images/blog2.png</image:loc>
+      <image:title>Rekomendasi Tempat Outbound Anak Terbaik di Malang</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://outbound-anakmalangg.vercel.app/blog/tips-memilih-outbound-anak-usia-dini.html</loc>
+    <lastmod>2026-02-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://outbound-anakmalangg.vercel.app/images/blog3.png</image:loc>
+      <image:title>Tips Memilih Paket Outbound Anak Usia Dini yang Tepat</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://outbound-anakmalangg.vercel.app/blog/aktivitas-outbound-seru-untuk-anak-tk.html</loc>
+    <lastmod>2026-02-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://outbound-anakmalangg.vercel.app/images/blog4.png</image:loc>
+      <image:title>Aktivitas Outbound Seru untuk Anak TK di Malang</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://outbound-anakmalangg.vercel.app/blog/pentingnya-outbound-untuk-perkembangan-anak.html</loc>
+    <lastmod>2026-02-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://outbound-anakmalangg.vercel.app/images/blog5.png</image:loc>
+      <image:title>Pentingnya Outbound untuk Perkembangan Motorik dan Sosial Anak</image:title>
+    </image:image>
+  </url>
+
+</urlset>

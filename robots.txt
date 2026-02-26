@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /js/
+Disallow: /css/
+
+Sitemap: https://outbound-anakmalangg.vercel.app/sitemap.xml
+
+# Gemilang Katun Outbound
+# Website: https://outbound-anakmalangg.vercel.app/
